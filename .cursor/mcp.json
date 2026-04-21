@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "laravel-boost": {
+      "command": "wsl.exe",
+      "args": [
+        "/home/danil/.config/herd-lite/bin/php",
+        "/home/danil/projects/shop-app-template/backend/artisan",
+        "boost:mcp"
+      ]
+    },
+    "nuxt": {
+      "type": "http",
+      "url": "https://nuxt.com/mcp",
+      "headers": {}
+    }
+  }
+}
